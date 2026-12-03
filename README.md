@@ -581,6 +581,8 @@ Unite is Shopify’s annual partner and developer conference. This is where they
 
 #### Analytics and reports
 
+- 📖 [Reconcile Shopify Tax fees from an orders CSV](https://gist.github.com/zhangyulong882/0a67235b6cb621feb68d1a93fa929421): a worked example covering gift card payments, multi-line orders and the per-order cap.
+
 - 📖 [6 Types of Inventory and Sales Reports to Use in Your Retail Store](https://www.vendhq.com/blog/retail-inventory-sales-reports/).
 
 #### Apps
