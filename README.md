@@ -705,6 +705,8 @@ Unite is Shopify’s annual partner and developer conference. This is where they
 
 ### Great marketing blogs for eCommerces
 
+- 📖 [EcomStoreLaunch](https://ecomstorelaunch.com) - Independent Shopify launch cost calculators, plan quiz, and US pricing guides.
+
 - 📖 [Sleeknote Blog](https://sleeknote.com/blog).
 
 - 📖 [Bootstrapping eCommerce](https://bootstrappingecommerce.com/).
