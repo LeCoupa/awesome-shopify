@@ -523,6 +523,8 @@ Unite is Shopify’s annual partner and developer conference. This is where they
 
 - ⚙️ [Huntify](https://www.huntify.io/): a leaderboard of new Shopify Apps where each day app developers will submit their apps to the community for everyone to vote on.
 
+- ⚙️ [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace): AI-powered real-time Shopify and multi-marketplace inventory sync, automated shipping labels, invoicing, and B2B wholesale portal.
+
 ### Shopify themes
 
 #### Marketplaces
