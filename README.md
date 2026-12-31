@@ -785,6 +785,8 @@ Unite is Shopify’s annual partner and developer conference. This is where they
 
 - 📖 [Shopify Developer Tools](https://help.shopify.com/en/api/tools/developer-tools).
 
+- 🛠 [shopify-scripttag-audit](https://github.com/carthagesys/shopify-scripttag-audit) - Zero-dependency MIT CLI to passively scan storefronts for legacy `asyncLoad` ScriptTags ahead of March 1, 2027 (JSON/CSV/MD/PDF + 56 vendor rules + anonymized 614-store benchmark).
+
 ### Theme building
 
 - 🖼 [Shopify Polaris](https://polaris.shopify.com/).
